@@ -154225,6 +154225,10 @@
 <e lm="petit tenidor"><p><l>petits<b/>tenidors</l><r>petit<b/>tenidor</r></p><par n="afores__n"/></e>
 <e lm="petit tenidor"><p><l>petita<b/>tenidora</l><r>petit<b/>tenidor</r></p><par n="q__n"/></e>
 <e lm="petit tenidor"><p><l>petites<b/>tenidores</l><r>petit<b/>tenidor</r></p><par n="escombraries__n"/></e>
+<e lm="vacança"><i>vacan</i><par n="adre/ça__n"/></e>
+<e lm="drag&#xF3; com&#xFA;"><p><l>dragó<b/>comú</l><r>dragó<s n="n"/><s n="m"/><s n="sg"/><g><b/>comú</g></r></p></e>
+<e lm="drag&#xF3; com&#xFA;"><p><l>dragons<b/>comuns</l><r>dragó<s n="n"/><s n="m"/><s n="pl"/><g><b/>comú</g></r></p></e>
+<e lm="destral de m&#xE0;"><i>destral</i><par n="accessibilitat__n"/><p><l><b/>de<b/>mà</l><r><g><b/>de<b/>mà</g></r></p></e>
 
 <!-- Hores en el sistemes de campanar i de rellotge -->
 <e lm="hores campanar">  <par n="hores_campanar(1)"/><par n="hores_numerals_pr"/><par n="atletisme__n"/></e>
