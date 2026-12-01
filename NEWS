@@ -1,0 +1,6 @@
+1st December 2026
+* Aragonese translation support update
+  * Added reviewed Catalan lexical entries for Aragonese translation, including
+    vacança/vacances, dragó comú/dragons comuns and destral de mà/destrals de mà,
+    using existing paradigms. Earlier targeted additions cover institutions,
+    surnames and adverbs. Pair-specific disambiguation stays in apertium-arg-cat.
